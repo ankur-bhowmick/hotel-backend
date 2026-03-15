@@ -38,7 +38,7 @@ app.use('/api/bookings', require('./routes/bookings'));
 // Root route
 app.get('/', (req, res) => {
     res.json({
-        message: 'Hotel Management API',
+        message: 'Hotel Management Backend',
         version: '1.0.0'
     });
 });
